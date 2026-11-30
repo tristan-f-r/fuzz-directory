@@ -540,6 +540,7 @@ sorted and usable list from [oss-fuzz](https://github.com/google/oss-fuzz/).
   python
 - sqlalchemy-utils: ([homepage](https://github.com/kvesteri/sqlalchemy-utils))
   made in python
+- rsyslog: ([homepage](https://www.rsyslog.com)) made in c
 - pam-ipmi: ([homepage](https://github.com/openbmc/pam-ipmi)) made in c
 - libarchive: ([homepage](https://github.com/libarchive/libarchive)) made in c++
 - gitpython: ([homepage](https://github.com/gitpython-developers/gitpython))
@@ -1130,6 +1131,7 @@ sorted and usable list from [oss-fuzz](https://github.com/google/oss-fuzz/).
 - croaring: ([homepage](https://roaringbitmap.org)) made in c
 - apache-commons-lang: ([homepage](https://github.com/apache/commons-lang)) made
   in jvm
+- dav2d: ([homepage](https://code.videolan.org/videolan/dav2d)) made in c
 - apache-commons-collections:
   ([homepage](https://commons.apache.org/proper/commons-collections/)) made in
   jvm
