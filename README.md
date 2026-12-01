@@ -619,6 +619,7 @@ sorted and usable list from [oss-fuzz](https://github.com/google/oss-fuzz/).
   made in python
 - httpcomponents-core:
   ([homepage](https://github.com/apache/httpcomponents-core)) made in jvm
+- herb: ([homepage](https://herb-tools.dev)) made in c
 - example: ([homepage](https://my-api.example.com)) made in c++
 - phosphor-certificate-manager:
   ([homepage](https://github.com/openbmc/phosphor-certificate-manager)) made in
