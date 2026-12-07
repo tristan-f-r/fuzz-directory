@@ -342,7 +342,6 @@ sorted and usable list from [oss-fuzz](https://github.com/google/oss-fuzz/).
 - poco: ([homepage](https://github.com/pocoproject/poco)) made in c++
 - catapult: ([homepage](https://github.com/nemtech/catapult-server)) made in
   undefined
-- loki: ([homepage](https://github.com/grafana/loki)) made in go
 - gpowerd: ([homepage](https://gbmc.googlesource.com/gPowerD/)) made in c++
 - apache-commons-validator:
   ([homepage](https://github.com/apache/commons-validator)) made in jvm
