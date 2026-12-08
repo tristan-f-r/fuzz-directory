@@ -379,6 +379,8 @@ sorted and usable list from [oss-fuzz](https://github.com/google/oss-fuzz/).
 - openexr: ([homepage](https://openexr.com)) made in c++
 - imagemagick: ([homepage](https://www.imagemagick.org)) made in c++
 - jooq: ([homepage](https://github.com/jOOQ/jOOQ.git)) made in jvm
+- ayakaleaf-pro: ([homepage](https://ayakaleaf-pro.ayaka.space)) made in
+  javascript
 - zeek: ([homepage](https://www.zeek.org)) made in c++
 - libldac:
   ([homepage](https://android.googlesource.com/platform/external/libldac)) made
