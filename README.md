@@ -68,6 +68,7 @@ sorted and usable list from [oss-fuzz](https://github.com/google/oss-fuzz/).
 - opencensus-python: ([homepage](https://opencensus.io/)) made in python
 - lark-parser: ([homepage](https://github.com/lark-parser/lark)) made in python
 - args: ([homepage](https://taywee.github.io/args/)) made in c++
+- rustfs: ([homepage](https://github.com/rustfs/rustfs)) made in rust
 - nestegg: ([homepage](https://github.com/kinetiknz/nestegg)) made in c++
 - prost: ([homepage](https://crates.io/crates/prost)) made in rust
 - angus-mail: ([homepage](https://eclipse-ee4j.github.io/mail)) made in jvm
