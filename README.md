@@ -23,6 +23,7 @@ sorted and usable list from [oss-fuzz](https://github.com/google/oss-fuzz/).
 - toolz: ([homepage](https://github.com/pytoolz/toolz)) made in python
 - pidgin: ([homepage](https://www.pidgin.im/)) made in c
 - timestamp-authority: ([homepage](https://sigstore.dev)) made in go
+- byte-buddy: ([homepage](https://bytebuddy.net)) made in jvm
 - httpcore: ([homepage](https://github.com/encode/httpcore)) made in python
 - cppitertools: ([homepage](https://github.com/ryanhaining/cppitertools)) made
   in c++
