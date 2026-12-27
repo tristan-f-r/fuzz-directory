@@ -340,6 +340,7 @@ sorted and usable list from [oss-fuzz](https://github.com/google/oss-fuzz/).
 - ipp-usb: ([homepage](https://github.com/OpenPrinting/ipp-usb)) made in go
 - uritemplate: ([homepage](https://github.com/python-hyper/uritemplate)) made in
   python
+- mergo: ([homepage](https://dario.cat/mergo/)) made in go
 - openjph: ([homepage](https://github.com/aous72/OpenJPH)) made in c++
 - glslang: ([homepage](https://github.com/khronosgroup/glslang)) made in c++
 - iroha: ([homepage](https://github.com/hyperledger/iroha)) made in c++
