@@ -344,6 +344,8 @@ sorted and usable list from [oss-fuzz](https://github.com/google/oss-fuzz/).
   python
 - mergo: ([homepage](https://dario.cat/mergo/)) made in go
 - openjph: ([homepage](https://github.com/aous72/OpenJPH)) made in c++
+- prebid-js: ([homepage](https://prebid.org/product-suite/prebidjs/)) made in
+  javascript
 - glslang: ([homepage](https://github.com/khronosgroup/glslang)) made in c++
 - iroha: ([homepage](https://github.com/hyperledger/iroha)) made in c++
 - liboqs: ([homepage](https://openquantumsafe.org/)) made in c
