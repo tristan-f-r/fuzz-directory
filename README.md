@@ -74,6 +74,8 @@ sorted and usable list from [oss-fuzz](https://github.com/google/oss-fuzz/).
 - prost: ([homepage](https://crates.io/crates/prost)) made in rust
 - angus-mail: ([homepage](https://eclipse-ee4j.github.io/mail)) made in jvm
 - expat: ([homepage](https://github.com/libexpat/libexpat)) made in c++
+- maxminddb-golang: ([homepage](https://github.com/oschwald/maxminddb-golang))
+  made in go
 - picotls: ([homepage](https://github.com/h2o/picotls)) made in c++
 - pyvex: ([homepage](https://api.angr.io/projects/pyvex/en/latest/api.html))
   made in python
@@ -1079,6 +1081,8 @@ sorted and usable list from [oss-fuzz](https://github.com/google/oss-fuzz/).
 - json: ([homepage](https://github.com/nlohmann/json)) made in c++
 - gprof2dot: ([homepage](https://github.com/jrfonseca/gprof2dot)) made in python
 - attrs: ([homepage](https://www.attrs.org)) made in python
+- maxminddb-rust: ([homepage](https://github.com/oschwald/maxminddb-rust)) made
+  in rust
 - teleport: ([homepage](https://github.com/gravitational/teleport)) made in go
 - clib: ([homepage](https://github.com/clibs/clib)) made in c
 - sigstore-java: ([homepage](https://www.sigstore.dev/)) made in jvm
