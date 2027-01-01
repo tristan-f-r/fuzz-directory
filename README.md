@@ -1029,6 +1029,7 @@ sorted and usable list from [oss-fuzz](https://github.com/google/oss-fuzz/).
 - sketches-core: ([homepage](https://github.com/DataSketches/sketches-core))
   made in jvm
 - crossplane: ([homepage](https://github.com/crossplane/crossplane)) made in go
+- takumi: ([homepage](https://takumi.kane.tw)) made in rust
 - ttf-parser: ([homepage](https://github.com/RazrFalcon/ttf-parser)) made in
   rust
 - httpx: ([homepage](https://github.com/encode/httpx)) made in python
